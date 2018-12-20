@@ -6,9 +6,15 @@ Voor ons project zijn wij actief bezig om feedback te verzamelen. Dit doen we om
 
 Nathan heeft ons plan aangehoord en daarnaast onze paper prototypes te zien gekregen. 
 Ondanks zijn leeftijd en zijn vrije vrijdagmiddag nam hij de feedback sessie erg serieus en heeft hij ons nuttige feedback gegeven.
-Positieve feedback:
+
+**Positieve feedback:**
 -  De game krijgt de volle aandacht van de doelgroep omdat deze doelgroep dol is op media.
--  Uitdagend
--  Leerzaam 
-Negatieve feedback:
--
+-  Uitdagende game (indien moeilijkere levels)
+-  Leerzame game
+-  Unieke game
+
+**Negatieve feedback:**
+-  De game heeft een beperkt aantal onderwerpen en dus ook een beperkt aantal vragen.
+-  De vragen zijn snel te makkelijk.
+
+
