@@ -1,0 +1,14 @@
+# Feedback
+
+Voor ons project zijn wij actief bezig om feedback te verzamelen. Dit doen we om onze applicatie te verbeteren in functionaliteit en gebruiksvriendelijkheid. We verzamelen voornamelijk feedback van onze gebruikers, kinderen uit groep 7 uit het basisonderwijs. 
+
+## 14 december 2018 --- Nathan, 10 jaar oud
+
+Nathan heeft ons plan aangehoord en daarnaast onze paper prototypes te zien gekregen. 
+Ondanks zijn leeftijd en zijn vrije vrijdagmiddag nam hij de feedback sessie erg serieus en heeft hij ons nuttige feedback gegeven.
+Positieve feedback:
+-  De game krijgt de volle aandacht van de doelgroep omdat deze doelgroep dol is op media.
+-  Uitdagend
+-  Leerzaam 
+Negatieve feedback:
+-
