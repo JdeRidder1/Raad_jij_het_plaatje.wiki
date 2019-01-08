@@ -1,7 +1,7 @@
 ## Raad jij het plaatje?
 
 "Raad jij het plaatje?" is de naam van onze game!
-"Raad jij het plaatje?" is een game die de speler leert om media kritisch te beoordelen. De speler krijgt elke ronde twee plaatjes gegeven, waarvan er één fake is. Na het raden van het fake plaatje moet de speler natuurlijk kunnen toelichten wát er fake is aan het gekozen plaatje. Op deze educatieve manier van spelen hopen wij dat wij onze spelers bewuster om laten gaan met (social)media. 
+"Raad jij het plaatje?" is een game die de speler leert om media kritisch te beoordelen. De speler krijgt elke ronde twee plaatjes gegeven, waarvan er één fake is. Na het raden van het fake plaatje moet de speler natuurlijk kunnen toelichten wát er fake is aan het gekozen plaatje. Op deze educatieve manier van spelen hopen wij dat wij onze spelers bewuster om laten gaan met (social)media. Een gedetailleerde beschrijving van de game is beschikbaar onder het kopje "5: Speluitleg". 
 
 
 ***
