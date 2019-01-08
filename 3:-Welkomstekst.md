@@ -1,8 +1,8 @@
-### Bij het opstarten van onze game krijgt de speler de volgende tekst te zien:
+### Bij het starten van onze game krijgt de speler de volgende tekst te zien:
 ___________________________________________
 
 
-Bedankt voor het spelen van Raadje Plaatje. 
+Bedankt voor het spelen van Raad Jij Het Plaatje. 
 Wij hebben speciaal voor jou en jouw klas een game ontwikkeld waarin je echte media gaat onderscheiden van neppe / fake media. 
 
 Misschien vraag je jezelf af: "Waarom is dit nodig?" Daar kunnen wij antwoord op geven!
