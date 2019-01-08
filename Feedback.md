@@ -1,4 +1,4 @@
-# Feedback
+##  Feedback
 
 Voor ons project zijn wij actief bezig om feedback te verzamelen. Dit doen we om onze applicatie te verbeteren in functionaliteit en gebruiksvriendelijkheid. We verzamelen voornamelijk feedback van onze gebruikers, kinderen uit groep 7 uit het basisonderwijs. 
 
@@ -18,3 +18,21 @@ Ondanks zijn leeftijd en zijn vrije vrijdagmiddag nam hij de feedback sessie erg
 -  De vragen zijn snel te makkelijk.
 
 
+***
+
+## 9 januari 2019 --- Groep 7 van de Regenboogschool
+
+
+--
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
