@@ -1,4 +1,4 @@
-### De speluitleg van onze game staat in de alinea's hieronder beschreven.
+### Een gedetailleerde instructie van "Raad jij het plaatje?" staat in de volgende alinea's beschreven.
 ___________________________________
 
 **Uitleg van het spel**
