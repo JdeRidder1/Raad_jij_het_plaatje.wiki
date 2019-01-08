@@ -8,6 +8,7 @@ Het contract is alleen geldig mits het bestand is ondertekend door alle betrokke
 
 ***
 
+
 ## Absentie
 
 Bij een absentie is het van belang dat de betreffende persoon de groep direct op de hoogte stelt via de afgesproken media (WhatsApp, Slack, email, SMS of telefonisch)
@@ -16,6 +17,7 @@ Wanneer een deelnemer ziek is wordt er samen met deze persoon overlegt of hij/zi
 
 Bij langdurige absentie dient de desbetreffende persoon de groep regelmatig op de hoogte te houden van zijn verzuim en bereikbaar te zijn. Mocht er door afwezigheid het project te veel hinder ondervinden, dan dient de projectgroep samen met de projectbegeleiding naar passende oplossing te zoeken.
 
+***
 ## **Afspraken over Presentie:**
 Onderstaande afspraken over presentie zijn gedurende het hele project van kracht:
 -	De deelnemer dient op onderling afgesproken tijdstip aanwezig te zijn,
@@ -39,14 +41,13 @@ Communicatie zal ten alle tijden aan de volgende richtlijnen voldoen.
 
 ## **Consequenties van het niet naleven van afspraken**
 Indien de gemaakte afspraken niet worden nagekomen zal het waarschuwingssysteem in werking worden gesteld.
-
 Het waarschuwingssysteem ziet er als volgt uit:
 
-Bij een overtreding van een regel krijgt de overtreder een mondelinge waarschuwing waarin hem wordt uitgelegd wat de consequenties zijn indien hij/zij weer de fout ingaat. Dit wordt binnen de groep gehouden.
+Bij een **eerste** overtreding van een regel krijgt de overtreder een interne waarschuwing waarin hem wordt gevraagd wat de reden is voor het niet nakomen van de afspraak. Daarnaast wordt uitgelegd wat de consequenties zijn indien hij/zij weer de fout ingaat. Dit wordt intern afgehandeld.
 
-Als een deelnemer voor de tweede keer een regel overtreedt of geen verbetering toont wordt er deze keer een schriftelijke waarschuwing gegeven. Hiervan wordt een rapport geschreven en naar de SLB.
+Bij een **tweede** overtreding van een regel of bij het gemis van verbetering wordt er deze keer een schriftelijke waarschuwing gegeven. Hiervan wordt een rapport geschreven die tevens met de SLB gedeeld wordt..
 
-Bij een derde overtreding of als er nog steeds geen verbetering is wordt er een gesprek met de SLB’ er gehouden waarin er een gezamenlijke oplossing wordt gezocht. Hier wordt afgesproken dat al er nog steeds geen verbetering getoond wordt de deelnemer de groep zal moeten verlaten. Dit gebeurd samen in overleg met de SLB’er.
+Bij een **derde** overtreding of als er nog steeds geen verbetering is wordt er een gesprek met de SLB’er gehouden waarin er een gezamenlijke oplossing wordt gezocht. Hier wordt afgesproken dat al er nog steeds geen verbetering getoond wordt de deelnemer de groep zal moeten verlaten. Dit gebeurd samen in overleg met de SLB’er.
 
 De consequenties van het waarschuwingssysteem zijn voor de deelnemer zelf.
 
