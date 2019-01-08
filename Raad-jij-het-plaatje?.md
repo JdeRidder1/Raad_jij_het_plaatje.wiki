@@ -18,7 +18,7 @@
 ## Verplichtingen en taken
 
 
-Wij als groepsgenoten hebben duidelijke en rechtvaardige afspraken met elkaar gemaakt. Sommige afspraken zijn erg concreet, zoals "Meld jezelf absent bij een absentie." Andere afspraken zijn minder concreet maar wel degelijk van essentieel belang, zoals: "Doe je uiterste best en stop maximaal energie in het project om het slagen te realiseren." Op een evenwichtige manier hebben wij bij elke sprint de taken verdeelt. Hierover meer onder het kopje 'Samenwerkingscontract' en de wekelijkse sprints.  
+Wij als groepsgenoten hebben duidelijke en rechtvaardige afspraken met elkaar gemaakt. Sommige afspraken zijn erg concreet, zoals "Meld jezelf absent bij een absentie." Andere afspraken zijn minder concreet maar wel degelijk van essentieel belang, zoals: "Doe je uiterste best en stop maximaal energie in het project om het slagen te realiseren." Op een evenwichtige manier hebben wij daarnaast bij elke sprint de taken verdeelt. Hierover meer onder het kopje 'Samenwerkingscontract' en de wekelijkse sprints.  
 
 
 
