@@ -1,4 +1,4 @@
-## **Samenwerkingscontract**
+# **Samenwerkingscontract**
 
 Dit samenwerkingscontract is van duur tot het project voldoende is beoordeeld. Dit wil zeggen dat als na de deadline onvoldoende is gescoord het contract niet afloopt, slechts als het project voldoende is beoordeeld of als daar geen mogelijkheid meer voor is. 
 
