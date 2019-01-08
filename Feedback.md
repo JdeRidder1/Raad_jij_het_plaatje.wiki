@@ -1,6 +1,6 @@
 ##  Feedback
 
-Voor ons project zijn wij actief bezig om feedback te verzamelen. Dit doen we om onze applicatie te verbeteren in functionaliteit en gebruiksvriendelijkheid. We verzamelen voornamelijk feedback van onze gebruikers, kinderen uit groep 7 uit het basisonderwijs. 
+Voor ons project zijn wij actief bezig om feedback te verzamelen. Dit doen we om onze applicatie te verbeteren in functionaliteit en gebruiksvriendelijkheid. We verzamelen voornamelijk feedback van onze gebruikers, kinderen uit groep 7 van het basisonderwijs. 
 
 ## 14 december 2018 --- Nathan, 10 jaar oud
 
