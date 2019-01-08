@@ -1,7 +1,7 @@
-**Onderwerp**
+## Raad jij het plaatje?
 
-Een game die echte media en neppe/bewerkte media laat zien en waarbij de
-speler deze van elkaar moet onderscheiden.
+"Raad jij het plaatje?" is de naam van onze game!
+"Raad jij het plaatje?" is een game die de speler leert om media kritisch te beoordelen. De speler krijgt elke ronde twee plaatjes gegeven, waarvan er één fake is. Daarna moet de speler natuurlijk kunnen toelichten wát er fake is. Verschillende onderwerpenOp deze educatieve manier van spelen hopen wij dat wij onze spelers bewuster om laten gaan met (social)media. 
 
 
 ***
