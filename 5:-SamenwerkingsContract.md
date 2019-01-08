@@ -12,7 +12,7 @@ Het contract is alleen geldig mits het bestand is ondertekend door alle betrokke
 Van elke deelnemer van onze groep wordt een maximale inzet verwacht. De deelnemer is geacht veel energie in het project te investeren. Wanneer er bij meer dan 1 persoon uit de groep een vermoeden bestaat dat een deelnemer zich niet volledig inzet het project tot slagen te krijgen, zullen we dit met deze persoon bespreken en zoeken naar een passende oplossing.
 
 Wanneer een persoon vast zit of simpelweg moeite heeft zijn gegeven taak te verrichten, dient hij onmiddellijk te delen met de groepsgenoten. We zijn immers groepsgenoten om o.a. elkaar te helpen bij onduidelijkheden! 
-
+***
 ## Absentie
 
 Bij een absentie is het van belang dat de betreffende persoon de groep direct op de hoogte stelt via de afgesproken media (WhatsApp, Slack, email, SMS of telefonisch)
