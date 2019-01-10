@@ -1,11 +1,16 @@
-##  Feedback
+##  Feedback & Gebruikerseisen
 
 Voor ons project zijn wij actief bezig om feedback te verzamelen. Dit doen we om onze applicatie te verbeteren in functionaliteit en gebruiksvriendelijkheid. We verzamelen voornamelijk feedback van onze gebruikers, kinderen uit groep 7 van het basisonderwijs. 
 
 ## 14 december 2018 --- Nathan, 10 jaar oud
 
 Nathan heeft ons plan aangehoord en daarnaast onze paper prototypes te zien gekregen. 
-Ondanks zijn leeftijd en zijn vrije vrijdagmiddag nam hij de feedback sessie erg serieus en heeft hij ons nuttige feedback gegeven.
+Ondanks zijn leeftijd en zijn vrije vrijdagmiddag nam hij de feedback sessie erg serieus en heeft hij ons nuttige feedback gegeven. We hebben hem daarnaast gevraagd om eisen op te noemen die van belang zijn.
+
+**Gebruikerseisen:**
+-  Maak de game mooi zodat het aantrekkelijk is voor kinderen om te spelen.
+-  Maak de game leerzaam maar niet saai.
+-  Maak de game uitdagend.
 
 **Positieve feedback:**
 -  De game krijgt de volle aandacht van de doelgroep omdat deze doelgroep dol is op media.
@@ -18,7 +23,24 @@ Ondanks zijn leeftijd en zijn vrije vrijdagmiddag nam hij de feedback sessie erg
 -  De vragen zijn snel te makkelijk.
 
 
+
 ***
+
+## 1 januari 2019 --- Jayden, 11 jaar oud
+
+Op nieuwjaarsdag hebben wij opnieuw een familielid benaderd, Jayden, 11 jaar oud. We lieten ons concept zien en de app die we op dat moment hadden. Opnieuw vroegen we gebruikerseisen en feedback.
+
+**Gebruikerseisen:**
+-  Game mag niet saai zijn.
+-  Game moet niet te begrijpelijk zijn. 
+
+**Positieve feedback:**
+-  Game is leuk
+-  Game is leerzaam
+-  Game is niet te moeilijk
+
+**Negatieve feedback:**
+-  Opdrachten zijn herhalend
 
 ## 9 januari 2019 --- Groep 7 van de Regenboogschool
 
