@@ -64,6 +64,20 @@ Voor de derde keer hebben wij iemand benadert en gevraagd om feedback over onze 
 **Negatieve feedback:**
 -  Kan saai worden na lang gebruik
 
+
+
+***
+
+## 9 januari 2019 --- Nathan, 10 jaar oud
+
+Opnieuw hebben we Nathan benadert, dit maal vlak voor het afronden van onze game. Deze feedback zien wij dus als een soort eindfeedback. Deze feedback was erg positief en dit bevestigde onze gedachten dat we een succesvol project afgerond hebben. 
+
+**Positieve feedback:**
+-  De moeilijkheidsgraad is verhoogd.
+-  Meer onderwerpen toegevoegd.
+-  Leerzaam
+-  Leuk
+
 ***
 
 De gekregen feedback was voor ons van essentieel belang. We hebben de negatieve feedback gebruikt en onze app er zo naar aangepast. De gebruiker heeft dit ook ervaren en dat is natuurlijk het doel. 
