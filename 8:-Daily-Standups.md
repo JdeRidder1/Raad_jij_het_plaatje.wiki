@@ -3,15 +3,28 @@
 We hebben daily standups gehouden en daaruit gewerkt. We lieten elkaar tijdens de deze standups weten of we op schema liepen met de opdracht die gemaakt moest worden. Problemen of moeilijkheden werden hier ook besproken. 
 
 ## Week 1
+**woensdag 12 december:**  geen bijzonderheden
+
+**donderdag 13 december:** geen bijzonderheden
+
+**vrijdag 14 december:** geen bijzonderheden
+
+## Week 2
+**maandag 17 december:** bespreking absenties & communicatie
+
 **woensdag 19 december:**  geen bijzonderheden
 
-**donderdag 20 december:** geen bijzonderheden
+**donderdag 20 december:** constateren probleem in de quiz.ts
 
-**vrijdag 21 december:** geen bijzonderheden
+**vrijdag 21 december:** bespreken probleem in de quiz.ts
 
-## Week 1
-**woensdag 19 december:**  geen bijzonderheden
+## Week 3
+**maandag 7 januari:** besproken hoe & wanneer we de app opleveren
 
-**donderdag 20 december:** geen bijzonderheden
+**woensdag 9 januari:**  alternatieve feedback sessie geregeld
 
-**vrijdag 21 december:** geen bijzonderheden
+**donderdag 10 januari:** inleverplan bedacht
+
+
+
+
