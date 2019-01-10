@@ -64,4 +64,8 @@ Voor de derde keer hebben wij iemand benadert en gevraagd om feedback over onze 
 **Negatieve feedback:**
 -  Kan saai worden na lang gebruik
 
+***
+
+De gekregen feedback was voor ons van essentieel belang. We hebben de negatieve feedback gebruikt en onze app er zo naar aangepast. De gebruiker heeft dit ook ervaren en dat is natuurlijk het doel. 
+
 
