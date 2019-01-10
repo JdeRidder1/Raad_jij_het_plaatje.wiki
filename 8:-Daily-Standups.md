@@ -28,7 +28,7 @@ We hebben daily standups gehouden en daaruit gewerkt. We lieten elkaar tijdens d
 
 
 
-Op 9 januari hebben wij onze Daily Standups gedeeld met onze feedbackgever & klant Nathan (zie 7: Feedback & Gebruiker
+Op 9 januari hebben wij onze Daily Standups gedeeld met onze feedbackgever & klant Nathan (_zie 7: Feedback & Gebruikerseisen_) Nathan was vooral benieuwd wat het probleem was dat we constateerden op 20 december en vroeg zich af waarom de communicatie niet goed was gegaan. Dit hebben we hem vervolgens uitgelegd. 
 
 
 
