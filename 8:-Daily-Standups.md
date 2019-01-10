@@ -28,3 +28,8 @@ We hebben daily standups gehouden en daaruit gewerkt. We lieten elkaar tijdens d
 
 
 
+Op 9 januari hebben wij onze Daily Standups gedeeld met onze feedbackgever & klant Nathan (zie 7: Feedback & Gebruiker
+
+
+
+
