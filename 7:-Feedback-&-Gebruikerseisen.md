@@ -28,7 +28,7 @@ Ondanks zijn leeftijd en zijn vrije vrijdagmiddag nam hij de feedback sessie erg
 
 ## 1 januari 2019 --- Jayden, 11 jaar oud
 
-Op nieuwjaarsdag hebben wij opnieuw een familielid benaderd, Jayden, 11 jaar oud. We lieten ons concept zien en de app die we op dat moment hadden. Opnieuw vroegen we gebruikerseisen en feedback.
+Op nieuwjaarsdag hebben wij opnieuw een familielid benadert, Jayden, 11 jaar oud. We lieten ons concept zien en de app die we op dat moment hadden. Opnieuw vroegen we gebruikerseisen en feedback.
 
 **Gebruikerseisen:**
 -  Game mag niet saai zijn.
@@ -42,19 +42,26 @@ Op nieuwjaarsdag hebben wij opnieuw een familielid benaderd, Jayden, 11 jaar oud
 **Negatieve feedback:**
 -  Opdrachten zijn herhalend
 
-## 9 januari 2019 --- Groep 7 van de Regenboogschool
 
 
---
--
--
--
--
--
--
--
--
--
--
--
--
+***
+
+## 8 januari 2019 --- Jacob, 10 jaar oud
+
+Voor de derde keer hebben wij iemand benadert en gevraagd om feedback over onze app. De feedback die wij kregen was leuk om te horen. Deze gebruiker heeft onze app namelijk als zeer positief ervaren.
+
+**Gebruikerseisen:**
+-  Game moet leuk zijn
+-  Game moet leerzaam zijn
+-  De plaatjes moeten mooi zijn
+
+**Positieve feedback:**
+-  Game ziet er mooi uit.
+-  Leuke plaatjes
+-  Geschikt als leermiddel.
+-  Leuk om officiële versie van te maken.
+
+**Negatieve feedback:**
+-  Kan saai worden na lang gebruik
+
+
